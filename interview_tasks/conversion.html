@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font-size: 100px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <input type="text" id="t1" name="t1" placeholder="enter" />
+    <div id="display" name="display"></div>
+    <script>
+      let text = document.getElementById("t1");
+      //   console.log(text);
+      let display = document.getElementById("display");
+      text.addEventListener("input", () => {
+        display.textContent = text.value;
+      });
+      //   function displayContent() {
+      //     let xhttp = new XMLHttpRequest();
+      //     xhttp.onreadystatechange = () => {
+      //       if (xhttp.readyState == 4 && xhttp.status == 200) {
+      //         display.innerText += text;
+      //       }
+      //     };
+      //   }
+    </script>
+  </body>
+</html>

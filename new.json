@@ -3,7 +3,5 @@
   "age": 23,
   "isSingle": true,
   "skills": ["Java", "SQL"],
-  "address": { "dist": "pdkt", "pin": 614630 },
-  {}
+  "address": { "dist": "pdkt", "pin": 614630 }
 }
-

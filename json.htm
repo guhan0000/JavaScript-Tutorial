@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -8,10 +8,12 @@
   <body>
     <script>
       let user = { name: "guhan", age: 23, gender: "male" };
+      console.log("user object", user);
+
       console.log(JSON.stringify(user));
       let bike = '{ "brand": "bajaj", "model": "pulsar150", "speed": 105 }';
       console.log(bike);
-      console.log(JSON.parse(bike));
+      console.log("bike object", JSON.parse(bike));
     </script>
   </body>
 </html>
